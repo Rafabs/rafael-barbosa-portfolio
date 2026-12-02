@@ -5,13 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#080d15">
   <meta name="description" content="Portfólio de Rafael Barbosa: tecnologia, dados e projetos digitais.">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Rafael Barbosa — Tecnologia com propósito">
+  <meta property="og:description" content="Projetos que conectam tecnologia, dados e mobilidade urbana.">
+  <meta name="twitter:card" content="summary">
   <title>Rafael Barbosa — Portfólio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
   <header class="site-header">
     <a class="brand" href="#inicio" aria-label="Rafael Barbosa, início"><span class="brand-mark">R</span><span>rafael<span class="accent">.</span></span></a>
     <nav aria-label="Navegação principal">
@@ -19,7 +26,7 @@
     </nav>
   </header>
 
-  <main>
+  <main id="conteudo" tabindex="-1">
     <section class="hero" id="inicio">
       <div class="hero-copy">
         <p class="eyebrow"><span class="status-dot"></span> TECNOLOGIA · DADOS · MOBILIDADE</p>
@@ -29,7 +36,7 @@
         <div class="hero-meta"><span>01 <i>—</i> Portfólio pessoal</span><span>São Paulo, Brasil</span></div>
       </div>
       <div class="hero-art" aria-hidden="true"><div class="orbit orbit-one"></div><div class="orbit orbit-two"></div><div class="orbit orbit-three"></div><div class="art-core"><span>RB</span><i></i></div><span class="art-label label-top">CONSTRUINDO O PRÓXIMO</span><span class="art-label label-bottom">DADOS → INSIGHTS → AÇÃO</span><span class="spark spark-one">✳</span><span class="spark spark-two">+</span></div>
-      <span class="hero-index">PORTFÓLIO / 2026</span>
+      <span class="hero-index">PORTFÓLIO / <span data-current-year>2026</span></span>
     </section>
 
     <section class="section about-section" id="sobre">
@@ -49,10 +56,10 @@
     <section class="section projects-section" id="projetos">
       <div class="projects-heading"><div class="section-heading"><p class="eyebrow">03 / SELEÇÃO DE PROJETOS</p><h2>Feitos para<br>o mundo real.</h2></div><p>Projetos que conectam tecnologia, informação e problemas do dia a dia.</p></div>
       <div class="projects-grid">
-        <article class="project-card project-featured"><div class="project-visual visual-transit"><img src="imgs/SP4U.gif" alt="Identidade visual do SP4U"><span class="visual-caption">DADOS ABERTOS / SP</span><span class="visual-number">01</span></div><div class="project-body"><div class="project-topline"><span>Mobilidade · Dados</span><span class="project-state"><i></i> Ativo</span></div><h3>SP4U</h3><p>Dados abertos sobre o transporte metroviário, metropolitano e metrorrodoviário do estado de São Paulo.</p><div class="project-footer"><span class="tech-tag">TRANSPORTE PÚBLICO</span><a href="https://github.com/Rafabs/SP-4-u" target="_blank" rel="noreferrer" aria-label="Ver SP4U no GitHub">Ver projeto <b>↗</b></a></div></div></article>
-        <article class="project-card"><div class="project-visual visual-finance"><span class="visual-wordmark">Fin<span>Dash</span></span><span class="visual-caption">FINANÇAS / INVESTIMENTOS</span><span class="visual-number">02</span></div><div class="project-body"><div class="project-topline"><span>Finanças · Dashboard</span></div><h3>FinDash</h3><p>Dashboard para acompanhar investimentos, indicadores e desempenho da carteira em um só lugar.</p><div class="project-footer"><span class="tech-tag">ANÁLISE DE CARTEIRA</span><a href="https://github.com/Rafabs/FinDash" target="_blank" rel="noreferrer" aria-label="Ver FinDash no GitHub">Ver projeto <b>↗</b></a></div></div></article>
-        <article class="project-card"><div class="project-visual visual-run"><img src="imgs/run-pace-logo.jpg" alt="Identidade visual do Run Pace"><span class="visual-caption">ESPORTES / COMUNIDADE</span><span class="visual-number">03</span></div><div class="project-body"><div class="project-topline"><span>Esportes · Em desenvolvimento</span></div><h3>Run Pace</h3><p>Uma ideia em construção para encontrar eventos de corrida, ciclismo e outras modalidades.</p><div class="project-footer"><span class="tech-tag">EVENTOS ESPORTIVOS</span><a href="https://github.com/Rafabs/run_pace" target="_blank" rel="noreferrer" aria-label="Ver Run Pace no GitHub">Ver projeto <b>↗</b></a></div></div></article>
-        <article class="project-card"><div class="project-visual visual-transit"><img src="imgs/SP4U.gif" alt="Identidade visual do SP4U Android"><span class="visual-caption">MOBILIDADE / ANDROID</span><span class="visual-number">04</span></div><div class="project-body"><div class="project-topline"><span>Mobilidade · Android</span></div><h3>SP4U Android</h3><p>Versão Android do SP4U, levando o projeto de mobilidade urbana para dispositivos móveis.</p><div class="project-footer"><span class="tech-tag">APLICATIVO MÓVEL</span><a href="https://github.com/Rafabs/SP-4-u-Android" target="_blank" rel="noreferrer" aria-label="Ver SP4U Android no GitHub">Ver projeto <b>↗</b></a></div></div></article>
+        <article class="project-card project-featured"><a class="project-visual visual-transit" href="https://github.com/Rafabs/SP-4-u" target="_blank" rel="noreferrer" aria-label="Abrir projeto SP4U no GitHub"><img src="imgs/SP4U.gif" alt="Logo do SP4U"><span class="visual-caption">DADOS ABERTOS / SP</span><span class="visual-number">01</span></a><div class="project-body"><div class="project-topline"><span>Mobilidade · Dados</span><span class="project-state"><i></i> Ativo</span></div><h3>SP4U</h3><p>Dados abertos sobre o transporte metroviário, metropolitano e metrorrodoviário do estado de São Paulo.</p><div class="project-footer"><span class="tech-tag">TRANSPORTE PÚBLICO</span><a href="https://github.com/Rafabs/SP-4-u" target="_blank" rel="noreferrer" aria-label="Ver SP4U no GitHub">Ver projeto <b>↗</b></a></div></div></article>
+        <article class="project-card"><a class="project-visual visual-finance" href="https://github.com/Rafabs/FinDash" target="_blank" rel="noreferrer" aria-label="Abrir FinDash no GitHub"><img src="https://raw.githubusercontent.com/Rafabs/FinDash/main/favicon.svg" alt="Logo do FinDash"><span class="visual-caption">FINANÇAS / INVESTIMENTOS</span><span class="visual-number">02</span></a><div class="project-body"><div class="project-topline"><span>Finanças · Dashboard</span></div><h3>FinDash</h3><p>Dashboard para acompanhar investimentos, indicadores e desempenho da carteira em um só lugar.</p><div class="project-footer"><span class="tech-tag">ANÁLISE DE CARTEIRA</span><a href="https://github.com/Rafabs/FinDash" target="_blank" rel="noreferrer" aria-label="Ver FinDash no GitHub">Ver projeto <b>↗</b></a></div></div></article>
+        <article class="project-card"><a class="project-visual visual-run" href="https://github.com/Rafabs/run_pace" target="_blank" rel="noreferrer" aria-label="Abrir Run Pace no GitHub"><img src="imgs/run-pace-logo.jpg" alt="Logo do Run Pace"><span class="visual-caption">ESPORTES / COMUNIDADE</span><span class="visual-number">03</span></a><div class="project-body"><div class="project-topline"><span>Esportes · Em desenvolvimento</span></div><h3>Run Pace</h3><p>Uma ideia em construção para encontrar eventos de corrida, ciclismo e outras modalidades.</p><div class="project-footer"><span class="tech-tag">EVENTOS ESPORTIVOS</span><a href="https://github.com/Rafabs/run_pace" target="_blank" rel="noreferrer" aria-label="Ver Run Pace no GitHub">Ver projeto <b>↗</b></a></div></div></article>
+        <article class="project-card"><a class="project-visual visual-transit" href="https://github.com/Rafabs/SP-4-u-Android" target="_blank" rel="noreferrer" aria-label="Abrir SP4U Android no GitHub"><img src="imgs/SP4U.gif" alt="Logo SP4U, versão Android"><span class="visual-caption">MOBILIDADE / ANDROID</span><span class="visual-number">04</span></a><div class="project-body"><div class="project-topline"><span>Mobilidade · Android</span></div><h3>SP4U Android</h3><p>Versão Android do SP4U, levando o projeto de mobilidade urbana para dispositivos móveis.</p><div class="project-footer"><span class="tech-tag">APLICATIVO MÓVEL</span><a href="https://github.com/Rafabs/SP-4-u-Android" target="_blank" rel="noreferrer" aria-label="Ver SP4U Android no GitHub">Ver projeto <b>↗</b></a></div></div></article>
         <a class="project-card github-card" href="https://github.com/Rafabs" target="_blank" rel="noreferrer"><span class="github-icon">GH</span><span class="eyebrow">MAIS CÓDIGO</span><strong>Veja o que estou<br>construindo agora.</strong><span class="github-link">Abrir GitHub <b>↗</b></span></a>
       </div>
     </section>
